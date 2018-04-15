@@ -1,3 +1,3 @@
-Welcome to the ticTacToe wiki!
+![Output](https://imgur.com/a/kzdhM)
 
-![](https://imgur.com/a/kzdhM)
+Welcome to the ticTacToe wiki!
